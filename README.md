@@ -4,7 +4,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=p0ise&theme=tokyonight" alt="p0ise" /></a> </p>
 
-- 🌱 I’m currently learning **C++, Binary Exploitation**
+- 🌱 I’m currently learning **Android, Binary Security**
 
 
 
